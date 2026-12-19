@@ -87,11 +87,11 @@
 
 | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/83/49/584847_5nM0F.jpg" width="120" height="170" title="千歳くんはラムネ瓶のなか 第2クール"/>](https://bgm.tv/subject/584847) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/cd/7b/77480_xuCK5.jpg" width="120" height="170" title="銀の匙 Silver Spoon 第2期"/>](https://bgm.tv/subject/77480) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/9a/85/611077_P5Pi5.jpg" width="120" height="170" title="名探偵プリキュア！"/>](https://bgm.tv/subject/611077) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/17/c7/554779_oPitO.jpg" width="120" height="170" title="生徒会にも穴はある！"/>](https://bgm.tv/subject/554779) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/89/fc/646154_uQi81.jpg" width="120" height="170" title="世界最強の魔女、始めました"/>](https://bgm.tv/subject/646154) |
 | :---: | :---: | :---: | :---: | :---: |
-| 4.8<br/>ep. 6/11 | 8.0<br/>ep. 8/11 | 6.7<br/>ep. 45/51 | 7.8<br/>ep. 10/12 | 6.4<br/>ep. 10/12 |
+| 4.8<br/>ep. 7/11 | 8.0<br/>ep. 8/11 | 6.7<br/>ep. 45/51 | 7.9<br/>ep. 10/12 | 6.4<br/>ep. 10/12 |
 
 | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/b6/e8/590553_Xz5PO.jpg" width="120" height="170" title="てつりょー！meet with 鉄道むすめ"/>](https://bgm.tv/subject/590553) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/55/e2/568244_e64dA.jpg" width="120" height="170" title="薬屋のひとりごと 第3期"/>](https://bgm.tv/subject/568244) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/dc/f7/511936_1tBtE.jpg" width="120" height="170" title="ロメリア戦記"/>](https://bgm.tv/subject/511936) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/c6/8d/624085_5dXDL.jpg" width="120" height="170" title="凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"/>](https://bgm.tv/subject/624085) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/d3/99/622288_nmbC3.jpg" width="120" height="170" title="FX戦士くるみちゃん"/>](https://bgm.tv/subject/622288) |
 | :---: | :---: | :---: | :---: | :---: |
-| 5.5<br/>ep. 10/12 | 7.3<br/>ep. 11/12 | 6.4<br/>ep. 11/12 | 6.8<br/>ep. 10/25 | 6.7<br/>ep. 11/12 |
+| 5.6<br/>ep. 10/12 | 7.2<br/>ep. 11/12 | 6.4<br/>ep. 11/12 | 6.8<br/>ep. 10/25 | 6.6<br/>ep. 11/12 |
 
 ---
 
@@ -99,7 +99,7 @@
 
 | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/74/d9/4221_ICHxt.jpg" width="120" height="170" title="瓶詰妖精"/>](https://bgm.tv/subject/4221) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/3a/0d/59664_xK3y7.jpg" width="120" height="170" title="銀の匙 Silver Spoon"/>](https://bgm.tv/subject/59664) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/54/d2/168634_22252.jpg" width="120" height="170" title="競女!!!!!!!!"/>](https://bgm.tv/subject/168634) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/c3/5b/8227_oZ2n4.jpg" width="120" height="170" title="かしまし 〜ガール・ミーツ・ガール〜"/>](https://bgm.tv/subject/8227) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/cd/4b/2129_fX9b7.jpg" width="120" height="170" title="けんぷファー"/>](https://bgm.tv/subject/2129) |
 | :---: | :---: | :---: | :---: | :---: |
-| 6/6.5<br/><details><summary></summary>ep8意外地很不错。早期子供向作品，还算可以吧。感觉作者很喜欢玩日语谐音，slow start里也有很多</details> | 8/7.9<br/><details><summary></summary>音乐从头c到尾，每到感性的地方都能把情绪顶上去，特别是ep10整集营造的又忧伤又热闹又成长的氛围，真是看的五味杂陈。看着男主笨拙的成长和周围可亲的大伙，每集整点畜牧小知识，真好啊.....</details> | N/6.4<br/><details><summary></summary></details> | N/6.4<br/><details><summary></summary></details> | N/6<br/><details><summary></summary></details> |
+| 6/6.5<br/><details><summary></summary>ep8意外地很不错。早期子供向作品，还算可以吧。感觉作者很喜欢玩日语谐音，slow start里也有很多</details> | 8/7.9<br/><details><summary></summary>音乐从头c到尾，每到感性的地方都能把情绪顶上去，特别是ep10整集营造的又忧伤又热闹又成长的氛围，真是看的五味杂陈。看着男主笨拙的成长和周围可亲的大伙，每集整点畜牧小知识，真好啊.....</details> | N/6.4<br/><details><summary></summary></details> | N/6.4<br/><details><summary></summary></details> | N/6.1<br/><details><summary></summary></details> |
 
 | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/bf/97/214671_77174.jpg" width="120" height="170" title="スロウスタート"/>](https://bgm.tv/subject/214671) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/98/2b/661692_pb2g9.jpg" width="120" height="170" title="フールナイト"/>](https://bgm.tv/subject/661692) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/9e/b3/486347_jKVqi.jpg" width="120" height="170" title="薬屋のひとりごと 第2期"/>](https://bgm.tv/subject/486347) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/db/94/513878_5f77g.jpg" width="120" height="170" title="Cyberpunk: Edgerunners 2"/>](https://bgm.tv/subject/513878) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/fe/31/420628_2ZEz0.jpg" width="120" height="170" title="薬屋のひとりごと"/>](https://bgm.tv/subject/420628) |
 | :---: | :---: | :---: | :---: | :---: |
