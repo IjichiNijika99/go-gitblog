@@ -85,13 +85,13 @@
 
 ### 在看
 
+| [<img src="https://lain.bgm.tv/r/400/pic/cover/l/b6/e8/590553_Xz5PO.jpg" width="120" height="170" title="てつりょー！meet with 鉄道むすめ"/>](https://bgm.tv/subject/590553) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/9a/85/611077_P5Pi5.jpg" width="120" height="170" title="名探偵プリキュア！"/>](https://bgm.tv/subject/611077) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/c6/8d/624085_5dXDL.jpg" width="120" height="170" title="凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"/>](https://bgm.tv/subject/624085) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/17/c7/554779_oPitO.jpg" width="120" height="170" title="生徒会にも穴はある！"/>](https://bgm.tv/subject/554779) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/df/90/1763_zaayi.jpg" width="120" height="170" title="創聖のアクエリオン"/>](https://bgm.tv/subject/1763) |
+| :---: | :---: | :---: | :---: | :---: |
+| 5.5<br/>ep. 11/12 | 6.7<br/>ep. 46/51 | 6.8<br/>ep. 11/25 | 7.9<br/>ep. 11/12 | 6.3<br/>ep. 2/26 |
+
 | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/e4/41/665390_UCHPM.jpg" width="120" height="170" title="氷の城壁 第2期"/>](https://bgm.tv/subject/665390) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/83/49/584847_5nM0F.jpg" width="120" height="170" title="千歳くんはラムネ瓶のなか 第2クール"/>](https://bgm.tv/subject/584847) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/89/fc/646154_uQi81.jpg" width="120" height="170" title="世界最強の魔女、始めました"/>](https://bgm.tv/subject/646154) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/1c/9b/537738_6rr67.jpg" width="120" height="170" title="とある暗部の少女共棲"/>](https://bgm.tv/subject/537738) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/cd/7b/77480_xuCK5.jpg" width="120" height="170" title="銀の匙 Silver Spoon 第2期"/>](https://bgm.tv/subject/77480) |
 | :---: | :---: | :---: | :---: | :---: |
 | 7.5<br/>ep. 12/13 | 4.8<br/>ep. 10/11 | 6.5<br/>ep. 11/12 | 6.9<br/>ep. 10/11 | 8.0<br/>ep. 8/11 |
-
-| [<img src="https://lain.bgm.tv/r/400/pic/cover/l/9a/85/611077_P5Pi5.jpg" width="120" height="170" title="名探偵プリキュア！"/>](https://bgm.tv/subject/611077) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/17/c7/554779_oPitO.jpg" width="120" height="170" title="生徒会にも穴はある！"/>](https://bgm.tv/subject/554779) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/b6/e8/590553_Xz5PO.jpg" width="120" height="170" title="てつりょー！meet with 鉄道むすめ"/>](https://bgm.tv/subject/590553) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/c6/8d/624085_5dXDL.jpg" width="120" height="170" title="凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"/>](https://bgm.tv/subject/624085) | [<img src="https://lain.bgm.tv/r/400/pic/cover/l/39/84/634708_NnWAS.jpg" width="120" height="170" title="塩対応の佐藤さんが俺にだけ甘い"/>](https://bgm.tv/subject/634708) |
-| :---: | :---: | :---: | :---: | :---: |
-| 6.7<br/>ep. 45/51 | 7.9<br/>ep. 10/12 | 5.5<br/>ep. 10/12 | 6.8<br/>ep. 10/25 | 5.2<br/>ep. 5/12 |
 
 ---
 
